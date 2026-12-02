@@ -14,7 +14,7 @@ nav:
       - Publishing data Advanced: datasets/PublishingAdvanced.md
       - Data Retrieval: datasets/jobs.md
       - Dashboard: 
-        - Search and Filter: datasets/DashboardDatasetsFiltering.md
+        - Search and Filter: datasets/dashboardDatasetFiltering.md
         - Configure Dataset Table: datasets/dashboardTableEditing.md
     - Proposals: 
       - proposals/index.md
